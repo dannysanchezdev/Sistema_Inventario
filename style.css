@@ -1,0 +1,42 @@
+:root {
+    --primary: #0f172a;
+    --accent: #2563eb;
+    --bg: #f8fafc;
+    --white: #ffffff;
+    --border: #e2e8f0;
+    --radius: 12px;
+}
+
+body { font-family: 'Inter', sans-serif; background: var(--bg); margin: 0; color: #1e293b; }
+.hidden { display: none !important; }
+
+/* NAVEGACION */
+.nav-bar {
+    background: var(--white); margin: 10px 20px; padding: 15px 25px;
+    border-radius: var(--radius); display: flex; justify-content: space-between;
+    align-items: center; border: 1px solid var(--border);
+}
+
+/* FORMULARIOS EN LINEA (Evita que se amontone) */
+.grid-form {
+    display: flex; flex-wrap: wrap; gap: 15px; 
+    margin-bottom: 25px; background: #f1f5f9; padding: 20px; border-radius: 8px;
+    align-items: flex-end;
+}
+.form-group { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 150px; }
+.form-group label { font-size: 12px; font-weight: bold; color: #64748b; }
+
+input, select { 
+    padding: 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; width: 100%; box-sizing: border-box;
+}
+
+/* TABLAS */
+.card { background: var(--white); padding: 25px; border-radius: var(--radius); margin: 20px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; padding: 12px; border-bottom: 2px solid var(--border); background: #f8fafc; color: var(--primary); }
+td { padding: 12px; border-bottom: 1px solid var(--border); }
+
+/* BOTONES */
+.btn-primary { background: var(--accent); color: white; border: none; padding: 11px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+.btn-warn { background: #f59e0b; color: white; border: none; padding: 6px 10px; border-radius: 6px; cursor: pointer; margin-right: 5px; }
+.btn-danger { background: #ef4444; color: white; border: none; padding: 6px 10px; border-radius: 6px; cursor: pointer; }
